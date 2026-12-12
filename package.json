@@ -1,0 +1,16 @@
+{
+  "name": "nanodocs",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js Markdown static site and documentation generator",
+  "main": "index.js",
+  "bin": {
+    "nanodocs": "./bin/nanodocs.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "bench": "node benchmark.js"
+  },
+  "keywords": ["markdown", "ssg", "static-site-generator", "documentation", "zero-dependency"],
+  "author": "gologerke-lgtm",
+  "license": "MIT"
+}
